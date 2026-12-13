@@ -1,80 +1,184 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=180&section=header&text=Hi,%20I'm%20Cyndel&fontSize=40&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=Fullstack%20Web%20Developer%20&%20Creative%20Mind&descSize=16&descAlignY=75" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=180&section=header&text=Cyndel%20Hérolt&fontSize=44&fontColor=ffffff&fontAlignY=48&desc=Full-Stack%20Web%20Developer&descSize=17&descAlignY=68&animation=fadeIn" width="100%" alt="Cyndel Hérolt — Full-Stack Web Developer" />
+
+  <p>
+    <em>Building web applications with a creative perspective.</em>
+  </p>
+
+  <p>
+    PHP · Symfony · TypeScript · Vue.js · Nuxt
+  </p>
+
+  <br>
+
+  <a href="https://cyndelherolt.fr">
+    <img src="https://img.shields.io/badge/Portfolio-151515?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/cyndel-herolt/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:cyndelherolt@gmail.com">
+    <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 
   <br><br>
 
-  <p><em>Fullstack Web Developer & Creative Mind</em></p>
-
-  <p>
-    <a href="http://cyndelherolt.fr"><img src="https://img.shields.io/badge/Portfolio-090d16?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-    &nbsp;&bull;&nbsp;
-    <a href="https://www.linkedin.com/in/cyndelherolt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    &nbsp;&bull;&nbsp;
-    <a href="mailto:cyndelherolt@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  </p>
+  📍 Troyes, France · Open to international opportunities
 
 </div>
 
----
+<br>
 
-## 🌿 About Me
+## 01 / About me
 
-> I’ve been learning to code since 2021, following a career change and a return to studies.
-> 
-> Originally more of an artist than a technician, I discovered a real curiosity for web development during my MMI studies — especially during my apprenticeship in the IT department of the IUT of Troyes.
+I'm a **Full-Stack Web Developer** with a background in multimedia,
+graphic design and photography.
 
----
+Since 2022, I've been building web applications for higher education
+at the **University Institute of Technology of Troyes**, part of the
+University of Reims Champagne-Ardenne.
 
-## 📌 Current Focus & Quick Facts
+My work covers the entire development lifecycle, from technical
+architecture and interface design to implementation, deployment
+and maintenance.
 
-| ⚡ Quick Facts | 🚀 Details |
+I particularly enjoy designing modular applications, solving
+complex business problems and creating interfaces that make
+everyday tasks easier.
+
+My creative background continues to influence the way I approach
+software development, especially when it comes to visual hierarchy,
+consistency and user experience.
+
+<br>
+
+## 02 / Selected work
+
+### [UniServices](https://github.com/IUTTroyes/uniServices)
+
+**A modular application platform for higher education.**
+
+`Project Creator` `Full-Stack Development` `Software Architecture`
+
+I designed and developed UniServices, a modular suite of web
+applications intended for students and staff at IUT de Troyes.
+
+I defined the technical architecture, selected the technology
+stack and built the core mechanisms that allow independent
+application modules to work together. 
+I work everyday on it, to make this app as perfect as possible.
+
+#### Key contributions
+
+- Designed the modular application architecture.
+- Developed the core logic connecting application bundles.
+- Built the authentication, intranet and vehicle fleet management modules.
+- Designed and implemented a widget-based dashboard.
+- Developed the user interfaces and backend APIs.
+- Coordinated development with another developer and reviewed code contributions.
+- Managed the server, database and deployment environment. [W.I.P]
+
+**Stack** — Symfony · API Platform · Vue 3 · TypeScript · MySQL
+
+**Status** — In development, ahead of the initial production release.
+
+[Explore the repository ↗](https://github.com/IUTTroyes/uniServices)
+
+<br>
+
+### UniFolio
+
+**A digital portfolio creation tool for higher education.**
+
+`Project Creator` `Proof of Concept` `Full-Stack Development`
+
+I designed and developed UniFolio to explore how university
+students could showcase their academic work, skills and learning
+experiences through a dedicated digital portfolio.
+
+The prototype attracted interest from educational engineers
+within the French national network of university institutes
+of technology (IUTs).
+
+**Status** — Proof of concept.
+
+<br>
+
+## 03 / Technical expertise
+
+### Backend & APIs
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,symfony,mysql&theme=dark" alt="PHP, Symfony, MySQL" />
+</p>
+
+PHP · Symfony · API Platform · REST APIs · MySQL
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,vue,nuxtjs,vite,html,css,tailwind&theme=dark" alt="JavaScript, TypeScript, Vue, Nuxt, Vite, HTML, CSS, Tailwind" />
+</p>
+
+JavaScript · TypeScript · Vue 3 · Composition API · Nuxt · Vite
+
+### Development environment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,bash,postman&theme=dark" alt="Git, GitHub, Linux, Ubuntu, Bash, Postman" />
+</p>
+
+Git · GitHub · Ubuntu · Bash · Multipass · Postman
+
+### Creative tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,blender&theme=dark" alt="Figma, Photoshop, Illustrator, After Effects, Premiere Pro, Blender" />
+</p>
+
+Interface design · Graphic design · Photography · Digital creation
+
+<br>
+
+## 04 / Currently exploring
+
+I'm continuously expanding my knowledge in areas that help me
+build and maintain reliable web applications.
+
+- Linux server administration
+- Application deployment and infrastructure
+- Web application security
+- Software architecture and maintainability
+
+I'm especially interested in projects with educational, social
+or community value.
+
+<br>
+
+## 05 / Beyond code
+
+My creative interests extend well beyond software development.
+
+| | |
 | :--- | :--- |
-| 🌍 **Location** | Troyes, France |
-| 🚀 **Currently Building** | Main developer on [UniServices](http://github.com/IUTTroyes/uniServices), an ecosystem of internal web tools for higher education |
-| 🧠 **Exploring** | Server administration, Linux environments, and web application security |
-| 🎯 **Looking to Collaborate** | Open to impactful projects with educational, social, or community value |
+| 📷 **Photography** | Street and architectural photography |
+| 🎨 **Visual arts** | Drawing, graphic design and digital creation |
+| 🎧 **Music** | Post-punk, coldwave and alternative music |
+| 🎸 **Guitar** | Playing and exploring music composition |
+| 🏓 **Table tennis** | Recreational player |
 
----
+<br>
 
-## 🎵 Outside of Code
+## 06 / Let's connect
 
-- 📸 **Photography** &nbsp;|&nbsp; Street & architectural photography
-- 🎧 **Music** &nbsp;|&nbsp; Post-punk & Coldwave music enthusiast
-- 🎸 **Creation** &nbsp;|&nbsp; Guitar player & music composition explorer
-- 🏓 **Sports** &nbsp;|&nbsp; Recreational table tennis player
+I'm always happy to discuss software development, creative
+projects and international collaborations.
 
----
+[Portfolio](https://cyndelherolt.fr) ·
+[LinkedIn](https://www.linkedin.com/in/cyndel-herolt/) ·
+[Email](mailto:cyndelherolt@gmail.com)
 
-## 🛠️ Tech Stack & Tools
+<br>
 
-### ⚙️ Backend & Systems
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
-
-### 💻 Frontend
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-### 🎨 Creative & Design
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white" />
-  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobe-after-effects&logoColor=white" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
-</p>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=100&section=footer" width="100%" alt="" />
