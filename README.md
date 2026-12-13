@@ -134,7 +134,7 @@ Git · GitHub · Ubuntu · Bash · Multipass · Postman
 ### Creative tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr,blender&theme=dark" alt="Figma, Photoshop, Illustrator, After Effects, Premiere Pro, Blender" />
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,blender&theme=dark" alt="Figma, Photoshop, Illustrator, After Effects, Premiere Pro, Blender" />
 </p>
 
 Interface design · Graphic design · Photography · Digital creation
