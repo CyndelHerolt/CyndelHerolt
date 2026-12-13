@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=180&section=header&text=Cyndel%20Hérolt&fontSize=44&fontColor=ffffff&fontAlignY=48&desc=Full-Stack%20Web%20Developer&descSize=17&descAlignY=68&animation=fadeIn" width="100%" alt="Cyndel Herolt — Full-Stack Web Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=180&section=header&text=Cyndel%20Herolt&fontSize=44&fontColor=ffffff&fontAlignY=48&desc=Full-Stack%20Web%20Developer&descSize=17&descAlignY=68&animation=fadeIn" width="100%" alt="Cyndel Herolt — Full-Stack Web Developer" />
 
   <p>
     <em>Building web applications with a creative perspective.</em>
