@@ -1,32 +1,40 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=180&section=header&text=Cyndel%20Herolt&fontSize=44&fontColor=ffffff&fontAlignY=48&desc=Full-Stack%20Web%20Developer&descSize=17&descAlignY=68&animation=fadeIn" width="100%" alt="Cyndel Herolt — Full-Stack Web Developer" />
+  <br>
+
+  <h1>Cyndel Hérolt.</h1>
 
   <p>
-    <em>Building web applications with a creative perspective.</em>
+    <strong>Full-Stack Web Developer</strong>
+    &nbsp; / &nbsp;
+    <em>Creative mind.</em>
   </p>
 
   <p>
-    PHP · Symfony · TypeScript · Vue.js · Nuxt
+    <code>PHP</code>
+    <code>Symfony</code>
+    <code>TypeScript</code>
+    <code>Vue.js</code>
+    <code>Nuxt</code>
   </p>
 
   <br>
 
-  <a href="https://cyndelherolt.fr">
-    <img src="https://img.shields.io/badge/Portfolio-151515?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/cyndel-herolt/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:cyndelherolt@gmail.com">
-    <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://cyndelherolt.fr">Portfolio ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/cyndel-herolt/">LinkedIn ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:cyndelherolt@gmail.com">Email ↗</a>
 
   <br><br>
 
-  📍 Troyes, France · Open to international opportunities
+  <sub>Troyes, France &nbsp; — &nbsp; Open to international opportunities</sub>
+
+  <br><br>
 
 </div>
+
+---
 
 <br>
 
