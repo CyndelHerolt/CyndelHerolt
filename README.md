@@ -2,7 +2,7 @@
 
   <br>
 
-  <h1>Cyndel Hérolt.</h1>
+  <h1>Cyndel Herolt.</h1>
 
   <p>
     <strong>Full-Stack Web Developer</strong>
