@@ -186,7 +186,3 @@ projects and international collaborations.
 [Portfolio](https://cyndelherolt.fr) ·
 [LinkedIn](https://www.linkedin.com/in/cyndel-herolt/) ·
 [Email](mailto:cyndelherolt@gmail.com)
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:090d16&height=100&section=footer" width="100%" alt="" />
